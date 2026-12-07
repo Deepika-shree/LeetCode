@@ -36,6 +36,7 @@
 | [0088-merge-sorted-array](https://github.com/Deepika-shree/LeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0204-count-primes](https://github.com/Deepika-shree/LeetCode/tree/main/0204-count-primes/) | Medium |
 | [0217-contains-duplicate](https://github.com/Deepika-shree/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
+| [0219-contains-duplicate-ii](https://github.com/Deepika-shree/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/Deepika-shree/LeetCode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0724-find-pivot-index](https://github.com/Deepika-shree/LeetCode/tree/main/0724-find-pivot-index/) | Easy |
 | [0832-flipping-an-image](https://github.com/Deepika-shree/LeetCode/tree/main/0832-flipping-an-image/) | Easy |
@@ -65,6 +66,7 @@
 | [0073-set-matrix-zeroes](https://github.com/Deepika-shree/LeetCode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0205-isomorphic-strings](https://github.com/Deepika-shree/LeetCode/tree/main/0205-isomorphic-strings/) | Easy |
 | [0217-contains-duplicate](https://github.com/Deepika-shree/LeetCode/tree/main/0217-contains-duplicate/) | Easy |
+| [0219-contains-duplicate-ii](https://github.com/Deepika-shree/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0242-valid-anagram](https://github.com/Deepika-shree/LeetCode/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/Deepika-shree/LeetCode/tree/main/0290-word-pattern/) | Easy |
 | [0409-longest-palindrome](https://github.com/Deepika-shree/LeetCode/tree/main/0409-longest-palindrome/) | Easy |
@@ -418,4 +420,8 @@
 | [1934-confirmation-rate](https://github.com/Deepika-shree/LeetCode/tree/main/1934-confirmation-rate/) | Medium |
 | [1965-employees-with-missing-information](https://github.com/Deepika-shree/LeetCode/tree/main/1965-employees-with-missing-information/) | Easy |
 | [1978-employees-whose-manager-left-the-company](https://github.com/Deepika-shree/LeetCode/tree/main/1978-employees-whose-manager-left-the-company/) | Easy |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0219-contains-duplicate-ii](https://github.com/Deepika-shree/LeetCode/tree/main/0219-contains-duplicate-ii/) | Easy |
 <!---LeetCode Topics End-->
