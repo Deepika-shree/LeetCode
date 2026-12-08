@@ -1,23 +1,28 @@
 
 class Solution {
     public int maxScore(String s) {
+        int totalone = 0;
+        for(int i=0;i<s.length();i++){
+            if(s.charAt(i) == '1'){
+                totalone++;
+            }
+        }
+        int onecount = 0;
+        int zerocount = 0;
         int max = 0;
-        for (int i = 1; i < s.length(); i++) {
-            int zeros = 0;
-            int ones = 0;
-            for (int j = 0; j < i; j++) {
-                if (s.charAt(j) == '0') {
-                    zeros++;
-                }
+        for(int i=0;i<s.length()-1;i++){
+            if(s.charAt(i) == '1'){
+                onecount++;
             }
-            for (int j = i; j < s.length(); j++) {
-                if (s.charAt(j) == '1') {
-                    ones++;
-                }
+            else{
+                zerocount++;
             }
-            int ans = zeros + ones;
-            max = Math.max(max,ans);
+            int sum = zerocount+(totalone-onecount);
+            if(sum>max){
+                max = sum;
+            }
         }
         return max;
+
     }
 }
