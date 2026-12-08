@@ -172,6 +172,7 @@
 | ------- | ------- |
 | [0724-find-pivot-index](https://github.com/Deepika-shree/LeetCode/tree/main/0724-find-pivot-index/) | Easy |
 | [1140-stone-game-ii](https://github.com/Deepika-shree/LeetCode/tree/main/1140-stone-game-ii/) | Medium |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/Deepika-shree/LeetCode/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Deepika-shree/LeetCode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Game Theory
 | Problem Name | Difficulty |
@@ -212,6 +213,7 @@
 | [0409-longest-palindrome](https://github.com/Deepika-shree/LeetCode/tree/main/0409-longest-palindrome/) | Easy |
 | [0412-fizz-buzz](https://github.com/Deepika-shree/LeetCode/tree/main/0412-fizz-buzz/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/Deepika-shree/LeetCode/tree/main/1108-defanging-an-ip-address/) | Easy |
+| [1422-maximum-score-after-splitting-a-string](https://github.com/Deepika-shree/LeetCode/tree/main/1422-maximum-score-after-splitting-a-string/) | Easy |
 | [2408-design-sql](https://github.com/Deepika-shree/LeetCode/tree/main/2408-design-sql/) | Medium |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Deepika-shree/LeetCode/tree/main/3302-find-the-lexicographically-smallest-valid-sequence/) | Medium |
 ## Greedy
